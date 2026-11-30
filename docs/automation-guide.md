@@ -7,3 +7,9 @@ Set Item added to Backlog, Item closed to Done and Pull request merged to Done. 
 Observe the new issue's admission and initial Status. Record the issue and PR statuses immediately before merge. Merge a tested PR targeting main with a valid closing keyword. Inspect the linked issue's closure, its final Status and the PR item's final Status separately. Capture timestamps or timeline links. If the expected transition fails, retain the evidence and record the actual settings before any manual repair. A manual correction cannot establish that a workflow ran.
 
 Sources: [native workflows](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-built-in-automations) and [automatic admission](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/adding-items-automatically).
+
+## Observed workflow
+
+Open issues from github-project-management enter Backlog automatically (filter `is:issue is:open`). Item added sets Backlog. Item closed and Pull request merged each set Done. Sync with issue status and Auto-close issue are disabled. All eight issues appeared in Backlog before manual planning. The author added PR #9 separately.
+
+Issue #1 stayed open through Backlog → Todo → In Progress → In Review. The middle three moves were manual. The author checked the five field rules and both synthetic records in the diff. Merging PR #9 with `Closes #1` closed the issue. Both the issue and the separate PR item subsequently showed Done without manual updates.
